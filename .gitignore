@@ -19,3 +19,6 @@ TradingAgents/
 
 # private deploy runbook, contains secret handling notes
 DEPLOY_COOLIFY.md
+
+# env files (never commit; see .env.example)
+.env*.local
